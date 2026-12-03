@@ -1,0 +1,90 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Light</title>
+
+    <style>
+
+       body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Gives Flexbox the full screen height to center vertically */
+    margin: 0;         /* Removes default browser margin */
+    background-color: rgb(131, 140, 140);
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 30px;
+    width: 150px;      /* Matches the circle width */
+    padding: 40px;     /* Even spacing around the lights */
+    background-color: black;
+    border-radius: 50px;
+}
+
+
+.red{
+    
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    
+    background-color: hsla(0, 100%, 50%, 0.285);
+}
+
+.red:hover{
+    background-color: rgb(255, 0, 0);
+}
+
+.yellow:hover{
+    background-color: rgb(255, 238, 4);
+}
+.green:hover{
+    background-color: rgb(73, 208, 11);
+}
+
+.yellow{
+    width: 150px;
+    height: 150px;
+    background-color: hsla(57, 100%, 50%, 0.285);
+     border-radius: 50%;
+}
+
+.green{
+    width: 150px;
+    height: 150px;
+    background-color: hsla(106, 92%, 30%, 0.285);
+     border-radius: 50%;
+}
+@keyframes red:hover {
+
+    
+}
+
+
+    </style>
+
+
+
+
+</head>
+<body>
+
+    <div class="box">
+
+<div class="red"></div>
+<div class="yellow"></div>
+<div class="green"></div>
+
+    </div>
+    
+</body>
+</html>

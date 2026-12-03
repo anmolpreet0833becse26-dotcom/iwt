@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+</head>
+<body>
+    <h1>Online Student Registration Portal</h1>
+    <p>Please fill in your accurate details to register for the current academic session.</p>
+    <hr>
+    <form action="#" method="post">
+        <p>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+        </p>
+        <p>
+            <label for="rollno">University Roll Number:</label><br>
+            <input type="text" id="rollno" name="rollno" placeholder="e.g., 261099xxxx">
+        </p>
+        <p>
+            <label for="email">Official Email ID:</label><br>
+            <input type="email" id="email" name="email" placeholder="name@chitkara.edu.in">
+        </p>
+        <p>
+            <label for="password">Portal Password:</label><br>
+            <input type="password" id="password" name="password">
+        </p>
+        <p>
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob">
+        </p>
+        <p>
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+        </p>
+        <p>
+            <label for="branch">Select Branch:</label><br>
+            <select id="branch" name="branch">
+                <option value="">--Select Department--</option>
+                <option value="CSE">B.E. Computer Science & Engineering</option>
+                <option value="ECE">B.E. Electronics & Communication</option>
+                <option value="ME">B.E. Mechanical Engineering</option>
+                <option value="CE">B.E. Civil Engineering</option>
+            </select>
+        </p>
+        <p>
+            <label>Mode of Commute:</label><br>
+            <input type="radio" id="dayscholar" name="commute" value="Day Scholar">
+            <label for="dayscholar">Day Scholar</label>
+            <input type="radio" id="hosteller" name="commute" value="Hosteller">
+            <label for="hosteller">Hosteller</label>
+        </p>
+        <p>
+            <label>Technical Clubs Interested In:</label><br>
+            <input type="checkbox" id="coding" name="clubs" value="Coding">
+            <label for="coding">Competitive Coding Club</label><br>
+            <input type="checkbox" id="webdev" name="clubs" value="WebDev">
+            <label for="webdev">Web Development Society</label><br>
+            <input type="checkbox" id="linux" name="clubs" value="Linux">
+            <label for="linux">Open Source & Linux Club</label><br>
+            <input type="checkbox" id="esports" name="clubs" value="Esports">
+            <label for="esports">Gaming & Esports Club</label>
+        </p>
+        <p>
+            <label for="address">Permanent Residential Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your complete address..."></textarea>
+        </p>
+        <p>
+            <button type="submit">Register Student</button>
+            <button type="reset">Clear Form</button>
+        </p>
+    </form>
+</body>
+</html>

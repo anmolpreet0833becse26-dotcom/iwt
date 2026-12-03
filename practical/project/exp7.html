@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Validated Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Portal (With Validation)</h1>
+    <hr>
+    <form action="#" method="post">
+        <p>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="50" placeholder="Minimum 3 characters">
+        </p>
+        <p>
+            <label for="rollno">University Roll Number (10 Digits):</label><br>
+            <input type="text" id="rollno" name="rollno" required pattern="[0-9]{10}" title="Roll number must be exactly 10 digits" placeholder="e.g., 2610990001">
+        </p>
+        <p>
+            <label for="email">Official University Email:</label><br>
+            <input type="email" id="email" name="email" required placeholder="username@chitkara.edu.in">
+        </p>
+        <p>
+            <label for="phone">Mobile Number:</label><br>
+            <input type="tel" id="phone" name="phone" required pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number" placeholder="9876543210">
+        </p>
+        <p>
+            <label for="age">Age (Years):</label><br>
+            <input type="number" id="age" name="age" required min="17" max="25" value="18">
+        </p>
+        <p>
+            <label for="sem">Current Semester:</label><br>
+            <input type="number" id="sem" name="sem" required min="1" max="8" value="1">
+        </p>
+        <p>
+            <label for="password">Create Password (8 to 16 characters):</label><br>
+            <input type="password" id="password" name="password" required minlength="8" maxlength="16">
+        </p>
+        <p>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset</button>
+        </p>
+    </form>
+</body>
+</html>

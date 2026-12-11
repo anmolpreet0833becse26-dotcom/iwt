@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal - Chitkara University</title>
+</head>
+<body>
+    <a href="#main-content" tabindex="1">Skip to Main Content</a>
+    <header role="banner">
+        <img src="https://www.chitkara.edu.in/cu-logo.webp" alt="Chitkara University Official Emblem" width="140" height="50">
+        <h1>Accessible Student Information Portal</h1>
+    </header>
+    <nav role="navigation" aria-label="Primary Portal Navigation">
+        <ul>
+            <li><a href="#main-content" tabindex="2">Announcements</a></li>
+            <li><a href="#feedback-section" tabindex="3">Accessibility Feedback</a></li>
+            <li><a href="#footer-info" tabindex="4">Contact Accessibility Cell</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <main id="main-content" role="main">
+        <section aria-labelledby="notice-heading">
+            <h2 id="notice-heading">Important Examination Notice</h2>
+            <p>Computer Based Tests (CAT-1) will be conducted in the Ground Floor Computer Labs. Screen reader software and high-contrast display modes are available on all terminals.</p>
+        </section>
+        <section id="feedback-section" aria-labelledby="form-heading">
+            <h2 id="form-heading">Request Exam Accommodation</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="student_name">Student Full Name (Required):</label><br>
+                    <input type="text" id="student_name" name="student_name" required aria-required="true" tabindex="5">
+                </p>
+                <p>
+                    <label for="assist_type">Required Assistive Support:</label><br>
+                    <select id="assist_type" name="assist_type" aria-label="Select Assistive Support Type" tabindex="6">
+                        <option value="none">No Special Requirement</option>
+                        <option value="screen_reader">Screen Reader Software</option>
+                        <option value="high_contrast">Large Font / High Contrast Display</option>
+                        <option value="extra_time">Extra Examination Time</option>
+                    </select>
+                </p>
+                <p>
+                    <button type="submit" tabindex="7">Submit Accommodation Request</button>
+                </p>
+                <div role="status" aria-live="polite">
+                    <p>Status: Ready to submit your accommodation preferences using Enter or Spacebar.</p>
+                </div>
+            </form>
+        </section>
+    </main>
+    <hr>
+    <footer id="footer-info" role="contentinfo">
+        <p>Chitkara University Student Welfare &amp; Accessibility Cell | Helpline: 01762-507084</p>
+    </footer>
+</body>
+</html>

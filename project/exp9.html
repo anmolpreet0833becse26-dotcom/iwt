@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chalkpad Student Self-Service Portal</title>
+</head>
+<body>
+    <header>
+        <h1>Chitkara Student Self-Service Portal</h1>
+        <p>Welcome, <strong>Anmolpreet Singh Mandal</strong> (B.E. CSE - Batch 2026)</p>
+        <nav>
+            <a href="#dashboard">Dashboard</a> |
+            <a href="#attendance">Attendance</a> |
+            <a href="#leave">Apply Leave</a> |
+            <a href="#support">Help Desk</a>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section id="dashboard">
+            <h2>Academic Progress Overview</h2>
+            <p>
+                <label for="att_bar">Overall Semester Attendance (88%):</label><br>
+                <meter id="att_bar" value="88" min="0" max="100" low="75">88%</meter>
+            </p>
+            <p>
+                <label for="lab_prog">Practical File Completion (6/10 Labs):</label><br>
+                <progress id="lab_prog" value="60" max="100">60%</progress>
+            </p>
+        </section>
+        <hr>
+        <section id="leave">
+            <h2>Quick Duty / Medical Leave Application</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="leave_type">Leave Category:</label><br>
+                    <select id="leave_type" name="leave_type" required>
+                        <option value="">-- Choose Category --</option>
+                        <option value="medical">Medical Leave</option>
+                        <option value="duty">Event / Duty Leave</option>
+                        <option value="personal">Personal Emergency</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="leave_date">Date of Absence:</label><br>
+                    <input type="date" id="leave_date" name="leave_date" required>
+                </p>
+                <p>
+                    <label for="reason">Brief Reason:</label><br>
+                    <textarea id="reason" name="reason" rows="3" cols="40" required placeholder="State your reason clearly..."></textarea>
+                </p>
+                <button type="submit">Submit Leave Request</button>
+                <button type="reset">Cancel</button>
+            </form>
+            <p><strong>System Feedback:</strong> <em>All fields marked are mandatory. Applications are processed within 24 hours.</em></p>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p>Need assistance? Contact IT Helpdesk at support@chitkara.edu.in</p>
+    </footer>
+</body>
+</html>
